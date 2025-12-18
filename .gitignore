@@ -1,0 +1,27 @@
+## -- General
+
+# Ignore VSCode workspace directory
+.vscode/
+
+# Ignore MacOS DS_Stores
+**/.DS_Store
+
+# Ignore clang-format file
+.clang-format
+
+# Ignore misc folder
+misc
+
+## -- C
+
+# Ignore Object files and ouptut Binary
+c/obj
+c/bin
+
+# Ignore docs folder
+c/docs
+
+## -- Java
+
+# Ignore Java Class files
+*.class

@@ -46,7 +46,7 @@ void free_VM(void);
  *
  * \return A result; one of InterpretResult
  */
-InterpretResult interpret(Chunk *source);
+InterpretResult interpret(const char* source);
 
 /**
  * \brief A function used to add something to the VM stack

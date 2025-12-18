@@ -8,19 +8,21 @@ I also expect to refactor large parts of this code base post-completion, to both
 
 ## Diverging changes or Additions
 
-Added an extra `DEBUG_PRINT_CODE` directive to [debug.h](c/src/debug.h) which toggles the Bytecode Chunk printout prior to interpretation.
+Added an extra `DEBUG_PRINT_CODE` directive to [debug.h](c/src/debug.h) which toggles the Bytecode Chunk printout prior to interpretation (This is added in Chapter 17 anyway).
+
+Tokens and OpCodes for extra operators / keywords are already added, though no actual logic yet handles them.
 
 ## Progress
 
 Java: Started, unlikely to finish (unless I get *really* bored, that is).
 
-C: Chapters 14 and 15 are 'complete', but are quite widely uncommented.
+C: Chapters 14 through 17 are 'complete', but are quite widely uncommented (lots of this code will change).
 
 ## Building
 
 The Java version doesn't come with anything, but you can use `javac` if you want, it should work with any good JDK.
 
-The C version comes with a makefile used to build it, running `make` in the `c` directory should build the executable as `c/bin/lox`.
+The C version comes with a makefile used to build it, running `make` in the `c` directory should build the executable as `c/bin/lox` (clang is required).
 
 ## Docs (for the C version only)
 

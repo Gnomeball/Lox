@@ -16,15 +16,15 @@ typedef enum {
   // Comparison Operators
   OP_EQUAL_EQUAL,   //!< ==
   OP_BANG_EQUAL,    //!< !=
-  OP_GREATER_EQUAL, //!< >=
-  OP_LESS_EQUAL,    //!< <=
   OP_GREATER,       //!< >
+  OP_GREATER_EQUAL, //!< >=
   OP_LESS,          //!< <
+  OP_LESS_EQUAL,    //!< <=
   // Unary Operators
-  OP_NEGATE,    //!< Unary negation operator; -
-  OP_DECREMENT, //!< Unary decrement operator; --
-  OP_INCREMENT, //!< Unary increment operator; ++
-  OP_NOT,       //!< Unary not operator, !
+  OP_NEGATE, //!< Unary negation operator; -
+  OP_NOT,    //!< Unary not operator, !
+  // OP_DECREMENT, //!< Unary decrement operator; --
+  // OP_INCREMENT, //!< Unary increment operator; ++
   // Binary Operators
   OP_ADD,      //!< Binary addition operator; +
   OP_SUBTRACT, //!< Binary subtraction operator; -

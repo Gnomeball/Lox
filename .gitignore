@@ -21,7 +21,14 @@ c/bin
 # Ignore docs folder
 c/docs
 
+# Ignore tests
+tests
+
 ## -- Java
 
 # Ignore Java Class files
 *.class
+
+# Ignore generic input/output files
+**/in.txt
+**/out.txt
